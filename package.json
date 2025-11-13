@@ -1,0 +1,9 @@
+{
+  "name": "lasavo-hackathon-workspace",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend",
+    "hardhat"
+  ]
+}
